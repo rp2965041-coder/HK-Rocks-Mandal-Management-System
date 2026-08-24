@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#fff4d6"/><stop offset="1" stop-color="#f7d892"/></linearGradient></defs>
+<rect width="800" height="900" fill="none"/>
+<g fill="url(#g)" stroke="#d99b2b" stroke-width="7" opacity=".9">
+ <circle cx="400" cy="235" r="120"/>
+ <path d="M285 250 C180 180 110 245 135 370 C155 470 265 430 325 345Z"/>
+ <path d="M515 250 C620 180 690 245 665 370 C645 470 535 430 475 345Z"/>
+ <path d="M335 330 C300 420 320 620 400 700 C480 620 500 420 465 330 C445 390 355 390 335 330Z"/>
+ <path d="M400 330 C365 395 380 510 400 585 C420 510 435 395 400 330Z" fill="#fff8e7"/>
+ <path d="M265 500 C180 530 175 650 290 690 C335 705 365 675 355 625Z"/>
+ <path d="M535 500 C620 530 625 650 510 690 C465 705 435 675 445 625Z"/>
+ <path d="M250 720 Q400 620 550 720 L610 820 Q400 875 190 820Z"/>
+</g>
+<circle cx="360" cy="220" r="12" fill="#8b2d18"/><circle cx="440" cy="220" r="12" fill="#8b2d18"/>
+<path d="M385 285 Q400 300 415 285" fill="none" stroke="#8b2d18" stroke-width="8" stroke-linecap="round"/>
+<text x="400" y="860" text-anchor="middle" font-family="Arial" font-size="34" fill="#9b3019">गणपती बाप्पा मोरया</text>
+</svg>
